@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "index": 55,
   "method": "Six public series from FRED. Each scored 0 (best reading on record) to 100 (worst reading on record). The index is their plain average.",
   "groups": {
@@ -13,16 +13,16 @@
       "group": "work",
       "label": "Underemployment (U-6)",
       "blurb": "Unemployed, plus people who gave up looking for now, plus part-timers who want full-time work.",
-      "value": 7.9,
+      "value": 7.5,
       "unit": "%",
       "decimals": 1,
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "best": 6.6,
       "best_period": "Dec 2022",
       "worst": 22.9,
       "worst_period": "Apr 2020",
       "record_since": "1994",
-      "score": 8,
+      "score": 6,
       "at_record": false,
       "source": "BLS",
       "url": "https://fred.stlouisfed.org/series/U6RATE",
@@ -61,7 +61,7 @@
       "value": 9.3,
       "unit": "%",
       "decimals": 1,
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "best": 4.8,
       "best_period": "May 1951",
       "worst": 27.5,
@@ -1521,6 +1521,10 @@
     [
       "2026-10",
       55.0
+    ],
+    [
+      "2026-11",
+      54.6
     ]
   ]
 }

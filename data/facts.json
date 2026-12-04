@@ -1,22 +1,22 @@
 {
-  "as_of": "2026-11-14",
+  "as_of": "2026-12-04",
   "how_to_update": "Change the value and its period together, and re-open the source. 'checked' records how each figure was confirmed. 'kept_by' says who keeps it current: 'series' is refreshed by scripts/refresh_facts.py in the daily job, 'report' is checked weekly against new editions and proposed in a pull request, 'manual' is prose a person rewrites, 'fixed' is history that does not change.",
   "facts": {
     "u3": {
-      "value": "4.1%",
-      "period": "Oct 2026",
+      "value": "4.0%",
+      "period": "Nov 2026",
       "source": "BLS Table A-15",
       "url": "https://www.bls.gov/news.release/empsit.t15.htm",
-      "checked": "primary page, read 2026-11-13",
-      "number": 4.1,
+      "checked": "data series (BLS unemployment rate (UNRATE)), refreshed automatically 2026-12-04",
+      "number": 4.0,
       "kept_by": "series"
     },
     "u6": {
-      "value": "7.9%",
-      "period": "Oct 2026",
+      "value": "7.5%",
+      "period": "Nov 2026",
       "source": "BLS Table A-15",
       "url": "https://www.bls.gov/news.release/empsit.t15.htm",
-      "checked": "primary page, read 2026-11-13",
+      "checked": "data series (BLS U-6 (U6RATE)), refreshed automatically 2026-12-04",
       "kept_by": "series"
     },
     "grad_underemp": {
@@ -28,11 +28,11 @@
       "kept_by": "report"
     },
     "lfpr": {
-      "value": "61.9%",
-      "period": "Oct 2026",
+      "value": "61.8%",
+      "period": "Nov 2026",
       "source": "BLS via FRED",
       "url": "https://fred.stlouisfed.org/series/CIVPART",
-      "checked": "primary page, read 2026-11-13",
+      "checked": "data series (BLS participation rate (CIVPART)), refreshed automatically 2026-12-04",
       "kept_by": "series"
     },
     "lfpr_feb2020": {
@@ -44,12 +44,12 @@
       "kept_by": "fixed"
     },
     "prime_men_out": {
-      "value": "10.3%",
-      "period": "Oct 2026",
+      "value": "10.6%",
+      "period": "Nov 2026",
       "source": "BLS series LNS11300061",
       "url": "https://data.bls.gov/timeseries/LNS11300061?years_option=all_years",
-      "checked": "primary page, read 2026-11-13",
-      "note": "100 minus the 89.7% participation rate of men aged 25 to 54",
+      "checked": "data series (BLS LNS11300061), refreshed automatically 2026-12-04",
+      "note": "100 minus the 89.4% participation rate of men aged 25 to 54",
       "kept_by": "series"
     },
     "prime_men_out_1950s": {
@@ -123,11 +123,11 @@
     },
     "insurance_jobs": {
       "value": "2.9M",
-      "period": "Oct 2026",
+      "period": "Nov 2026",
       "source": "BLS payroll survey",
       "url": "https://data.bls.gov/timeseries/CES5552400001",
-      "checked": "primary page, read 2026-11-13",
-      "note": "2,917,800, preliminary",
+      "checked": "data series (BLS CES5552400001), refreshed automatically 2026-12-04",
+      "note": "2,920,600, preliminary",
       "kept_by": "series"
     },
     "mck_hours": {
