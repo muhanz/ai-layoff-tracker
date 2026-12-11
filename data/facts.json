@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-11",
   "how_to_update": "Change the value and its period together, and re-open the source. 'checked' records how each figure was confirmed. 'kept_by' says who keeps it current: 'series' is refreshed by scripts/refresh_facts.py in the daily job, 'report' is checked weekly against new editions and proposed in a pull request, 'manual' is prose a person rewrites, 'fixed' is history that does not change.",
   "facts": {
     "u3": {
@@ -187,12 +187,12 @@
       "kept_by": "report"
     },
     "bfs_apps": {
-      "value": "about 500,000",
-      "period": "Oct 2026",
+      "value": "about 510,000",
+      "period": "Nov 2026",
       "source": "Census Business Formation Statistics",
       "url": "https://fred.stlouisfed.org/series/BABATOTALSAUS",
-      "checked": "primary page, read 2026-11-13",
-      "note": "501,609; 2019 average 293,133 (+71%)",
+      "checked": "data series (Census BABATOTALSAUS), refreshed automatically 2026-12-11",
+      "note": "513,508; 2019 average 293,133 (+75%)",
       "kept_by": "series"
     },
     "bfs_employer_note": {
