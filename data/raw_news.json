@@ -46,5 +46,21 @@
       "url": "https://indianexpress.com",
       "country": "in"
     }
+  },
+  {
+    "id": "ab08130592f0e880331acf8ab5a93d06",
+    "title": "What to consider if a company that made AI-related job cuts wants you back",
+    "description": "Companies around the world are increasingly citing artificial intelligence when slashing jobs, fueling anxiety that a lot more workers may lose their livelihoods to machines.",
+    "content": "NEW YORK: Companies around the world are increasingly citing artificial intelligence when slashing jobs, fueling anxiety that a lot more workers may lose their livelihoods to machines.\nMicrosoft, Barclays Bank and supermarket chain Kroger are among t... [7201 chars]",
+    "url": "https://www.thestar.com.my/tech/tech-news/2026/11/16/what-to-consider-if-a-company-that-made-ai-related-job-cuts-wants-you-back",
+    "image": "https://apicms.thestar.com.my/uploads/images/2026/11/11/4207226.jpg",
+    "publishedAt": "2026-11-16T01:00:00Z",
+    "lang": "en",
+    "source": {
+      "id": "1e30d944d63d9090db5a2c2e28a8772f",
+      "name": "The Star",
+      "url": "https://www.thestar.com.my",
+      "country": "my"
+    }
   }
 ]
