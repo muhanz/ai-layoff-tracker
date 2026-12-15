@@ -1,5 +1,21 @@
 [
   {
+    "id": "474208ed1d9745cbf355205050a49e02",
+    "title": "Kroger faces US heat over 3,000 layoffs, India hiring; senator demands answers by Dec 21",
+    "description": "US Senator Bernie Moreno demands Kroger address layoffs of 3,000 corporate jobs and its expansion in India by December 21, amid criticism over shifting jobs overseas and focusing on AI to cut costs. Kroger faces scrutiny over transparency and impact on American workers.",
+    "content": "The news comes after the US supermarket giant announced in October that it would cut about 3,000 roles across its corporate workforce (accounting for 37% of jobs) over the next three years amid plans to expand its use of artificial intelligence. Near... [5573 chars]",
+    "url": "https://www.financialexpress.com/world-news/us-news/kroger-faces-us-heat-over-3000-layoffs-india-hiring-senator-demands-answers-by-dec-21/4408600/",
+    "image": "https://images.financialexpressdigital.com/2026/12/kroger-layoffs_20261213110044.jpg",
+    "publishedAt": "2026-12-13T11:14:53Z",
+    "lang": "en",
+    "source": {
+      "id": "63361c66f51ee0c82a5325ba1c7b8d06",
+      "name": "The Financial Express",
+      "url": "https://www.financialexpress.com",
+      "country": "in"
+    }
+  },
+  {
     "id": "5312b82f30271962af3bb59e9a21608d",
     "title": "Swiggy Instamart Layoffs: 340 Jobs Cut Amid Rising AI Adoption; Which Departments Will Get Affected?",
     "description": "Swiggy's quick-commerce arm Instamart has laid off around 340 employees, largely across corporate and support functions, as it restructures operations amid rising AI adoption and competition.",
@@ -45,22 +61,6 @@
       "name": "The Indian Express",
       "url": "https://indianexpress.com",
       "country": "in"
-    }
-  },
-  {
-    "id": "ab08130592f0e880331acf8ab5a93d06",
-    "title": "What to consider if a company that made AI-related job cuts wants you back",
-    "description": "Companies around the world are increasingly citing artificial intelligence when slashing jobs, fueling anxiety that a lot more workers may lose their livelihoods to machines.",
-    "content": "NEW YORK: Companies around the world are increasingly citing artificial intelligence when slashing jobs, fueling anxiety that a lot more workers may lose their livelihoods to machines.\nMicrosoft, Barclays Bank and supermarket chain Kroger are among t... [7201 chars]",
-    "url": "https://www.thestar.com.my/tech/tech-news/2026/11/16/what-to-consider-if-a-company-that-made-ai-related-job-cuts-wants-you-back",
-    "image": "https://apicms.thestar.com.my/uploads/images/2026/11/11/4207226.jpg",
-    "publishedAt": "2026-11-16T01:00:00Z",
-    "lang": "en",
-    "source": {
-      "id": "1e30d944d63d9090db5a2c2e28a8772f",
-      "name": "The Star",
-      "url": "https://www.thestar.com.my",
-      "country": "my"
     }
   }
 ]
