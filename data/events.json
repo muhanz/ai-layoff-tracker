@@ -1,7 +1,7 @@
 {
   "metadata": {
     "start_date": "2023-03-14",
-    "last_updated": "2026-12-16T01:54:45Z",
+    "last_updated": "2026-12-16T16:42:35Z",
     "total_confirmed": 261241,
     "total_estimated": 557356,
     "total_likely": 277045,
@@ -1248,9 +1248,9 @@
           "last_checked": "2026-12-16"
         },
         "https://www.financialexpress.com/life/technology/meta-to-cut-over-2200-jobs-in-menlo-park-as-ai-restructuring-accelerates/4257195/": {
-          "alive": false,
+          "alive": true,
           "last_checked": "2026-12-16",
-          "last_alive": "2026-12-06"
+          "last_alive": "2026-12-16"
         },
         "https://timesofindia.indiatimes.com/technology/tech-news/after-8000-layoffs-meta-ceo-mark-zuckerberg-makes-a-confession-to-employees-says-we-dont-expect-more-layoffs-this-year-but-dont-want-to-overpromise-because-/articleshow/131801066.cms": {
           "alive": true,
@@ -1393,9 +1393,9 @@
           "last_alive": "2026-12-16"
         },
         "https://indianexpress.com/shorts/world/oracle-layoffs-cloud-infrastructure-ai-restructuring-job-cuts-10895293/": {
-          "alive": false,
+          "alive": true,
           "last_checked": "2026-12-16",
-          "last_alive": "2026-12-06"
+          "last_alive": "2026-12-16"
         }
       }
     },
@@ -1439,9 +1439,9 @@
           "last_alive": "2026-12-16"
         },
         "https://indianexpress.com/article/world/microsoft-layoffs-4800-jobs-cut-xbox-commercial-ai-restructuring-10774405/": {
-          "alive": false,
+          "alive": true,
           "last_checked": "2026-12-16",
-          "last_alive": "2026-12-06"
+          "last_alive": "2026-12-16"
         },
         "https://www.foxnews.com/tech/ai-newsletter-microsoft-cuts-thousands-jobs": {
           "alive": true,
@@ -1923,9 +1923,9 @@
           "last_alive": "2026-12-16"
         },
         "https://www.financialexpress.com/world-news/us-news/37-corporate-staff-out-largest-us-grocery-giant-announces-historic-layoffs-bets-big-on-ai/4360741/": {
-          "alive": false,
+          "alive": true,
           "last_checked": "2026-12-16",
-          "last_alive": "2026-12-06"
+          "last_alive": "2026-12-16"
         }
       }
     },
@@ -1988,9 +1988,9 @@
           "last_alive": "2026-12-16"
         },
         "https://www.financialexpress.com/business/news/amazon-layoffs-250-jobs-cut-as-tech-giant-reviews-costs-after-new-product-launches/4371850/": {
-          "alive": false,
+          "alive": true,
           "last_checked": "2026-12-16",
-          "last_alive": "2026-12-06"
+          "last_alive": "2026-12-16"
         }
       }
     },
@@ -2046,9 +2046,9 @@
       "locked": false,
       "link_status": {
         "https://indianexpress.com/article/technology/10000-jobs-at-risk-as-sap-restructures-business-around-ai-10980474/": {
-          "alive": false,
+          "alive": true,
           "last_checked": "2026-12-16",
-          "last_alive": "2026-12-06"
+          "last_alive": "2026-12-16"
         }
       }
     }
